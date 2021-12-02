@@ -9,4 +9,4 @@ Undefined control sequence. \qty
 解决方案：
 - 将 `\qty` 改成 `\SI`
 - 注释带有 `\qty` 的那一段
-- 更新全部宏包
+- [更新全部宏包](https://github.com/sikouhjw/gdutthesis/wiki/latex_introduction)
