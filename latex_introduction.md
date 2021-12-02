@@ -5,3 +5,7 @@
 # LaTeX 基本常识、用法
 
 请参考 [lshort-zh-cn](https://github.com/CTeX-org/lshort-zh-cn/releases/latest)
+
+# LaTeX 进阶
+
+请参考[《LaTeX入门》](https://github.com/sikouhjw/gdutthesis/issues/8)
