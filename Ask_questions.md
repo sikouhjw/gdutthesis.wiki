@@ -55,7 +55,7 @@
    - 编译方式：`xelatex`、`lualatex`
    - 操作系统：win 10、mac、ubuntu
 2. 描述问题
-   - 报错。请提供上述信息后，提供 MWE 和 `log` 文件。不接受编辑器编译显示的报错，只接受[命令行编译](https://github.com/OsbertWang/install-latex-guide-zh-cn/releases/latest)显示的报错
+   - 报错。请提供上述信息后，提供 MWE 和 `log` 文件。不接受编辑器编译显示的报错，只接受[命令行编译](https://github.com/sikouhjw/gdutthesis/wiki/latex_introduction)显示的报错
    - 需求。
      - 如果是『模板』本身的缺陷导致没有做到的需求，请详细描述（前提是你看完了[撰写规范](https://yjs.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1533825352&wbfileid=3799073)和[广东工业大学研究生学位论文撰写规范格式模板](https://yjs.gdut.edu.cn/guangdonggongyedaxueyanjiushengxueweilunwenzhuanxieguifangeshimoban.docx)）
      - 如果是通用性问题，请移步[更适合讨论的地方](https://github.com/CTeX-org/forum)
