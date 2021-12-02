@@ -1,0 +1,7 @@
+# 安装发行版、更新全部宏包
+
+请参考 [install-latex-guide-zh-cn](https://github.com/OsbertWang/install-latex-guide-zh-cn/releases/latest)
+
+# LaTeX 基本常识、用法
+
+请参考 [lshort-zh-cn](https://github.com/CTeX-org/lshort-zh-cn/releases/latest)
