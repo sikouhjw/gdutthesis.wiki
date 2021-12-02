@@ -1,4 +1,4 @@
-# 安装发行版、更新全部宏包
+# 安装发行版、更新全部宏包、命令行编译
 
 请参考 [install-latex-guide-zh-cn](https://github.com/OsbertWang/install-latex-guide-zh-cn/releases/latest)
 
