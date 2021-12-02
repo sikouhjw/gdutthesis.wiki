@@ -1,6 +1,7 @@
 # 入门方面
 
 - [如何入门](https://github.com/sikouhjw/gdutthesis/wiki/latex_introduction)
+- [数学公式](https://github.com/sikouhjw/gdutthesis/wiki/math)
 
 # 提问方面
 
