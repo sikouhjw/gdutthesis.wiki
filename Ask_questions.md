@@ -44,7 +44,7 @@
 
 5. 在准备 MWE 时能帮上忙的宏包
    - `lipsum` 和 `zhlipsum`，方便地输出多段预设的西文和中文文本。
-   - `mwe`（[ctan.org/pkg/mwe](ctan.org/pkg/mwe)），提供示例图片（如 `example-image.pdf`）。
+   - `mwe`（[ctan.org/pkg/mwe](https://ctan.org/pkg/mwe)），提供示例图片（如 `example-image.pdf`）。
 
 # 对于本模板的提问流程
 
