@@ -48,7 +48,7 @@
 
 # 对于本模板的提问流程
 
-1. 查看 [issues](https://github.com/sikouhjw/gdutthesis/issues) 和 [wiki](https://github.com/sikouhjw/gdutthesis/wiki) 里有无已提问的问题
+1. 查看 [issues](https://github.com/sikouhjw/gdutthesis/issues)、[discussions](https://github.com/sikouhjw/gdutthesis/discussions) 和 [wiki](https://github.com/sikouhjw/gdutthesis/wiki) 里有无已提问的问题
 1. 提供模板版本、发行版版本、编译方式、操作系统等信息
    - 模板版本：发行版、最新版、xx-yy 日更新的版本
    - 发行版版本：texlive 2021（未更新）、texlive 2021（最新版）、texlive 2021（xx-yy 日更新全部宏包）、Overleaf
